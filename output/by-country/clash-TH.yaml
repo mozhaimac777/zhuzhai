@@ -21,15 +21,15 @@ proxies:
   type: vless
   server: aisplay.ais.co.th
   port: 80
-  uuid: 75af387f-99c5-47a8-9f1b-1eb9703a5707
+  uuid: 12a4595e-70f1-4bbe-8ae8-eae3363c4891
   udp: true
   tls: false
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /pro
+    path: /ggf
     headers:
-      Host: d3ovxdam53bl8f.cloudfront.net
+      Host: dz1wsoabehhmc.cloudfront.net
 - name: 🇹🇭 TH 03 - xiaohe
   type: vless
   server: aisplay.ais.co.th
@@ -60,15 +60,15 @@ proxies:
   type: vless
   server: aisplay.ais.co.th
   port: 80
-  uuid: 75af387f-99c5-47a8-9f1b-1eb9703a5707
+  uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
   udp: true
   tls: false
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /pro
+    path: /yay
     headers:
-      Host: d3ovxdam53bl8f.cloudfront.net
+      Host: d37bawnvqx75hf.cloudfront.net
 proxy-groups:
 - name: PROXIES
   type: select
