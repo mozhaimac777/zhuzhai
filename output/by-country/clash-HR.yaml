@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇭🇷 HR 02 - xiaohe
   type: ss
   server: 79.127.144.65
@@ -32,7 +32,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: 82.47.142.6
 - name: 🇭🇷 HR 04 - xiaohe
   type: vmess
   server: 82.47.142.6
@@ -54,7 +54,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.47.142.6
+  servername: None
 - name: 🇭🇷 HR 06 - xiaohe
   type: vmess
   server: 82.47.142.17
@@ -65,7 +65,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇭🇷 HR 07 - xiaohe
   type: vmess
   server: 82.47.142.8
